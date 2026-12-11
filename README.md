@@ -3,7 +3,7 @@
 An interactive **Microsoft Power BI** dashboard (`hospital.pbix`) built to monitor hospital operations, track key performance indicators (KPIs), and uncover operational trends.
 
 ## Dashboard Preview
-[View Full Dashboard (PDF)](hospital_dashboard.pdf)
+[View Full Dashboard (PDF)](hospital.pdf)
 
 ## Tools & Features Used
 - **Microsoft Power BI Desktop** for interactive reporting and visual design
@@ -16,5 +16,5 @@ An interactive **Microsoft Power BI** dashboard (`hospital.pbix`) built to monit
 - `hospital_dashboard.pdf` — Exported multi-page PDF of the dashboard
 
 ## How to View
-1. Click **`hospital_dashboard.pdf`** above to view all dashboard pages directly in your browser.
+1. Click **`hospital.pdf`** above to view all dashboard pages directly in your browser.
 2. To interact with filters and slicers, download **`hospital.pbix`** and open it in **Microsoft Power BI Desktop**.
